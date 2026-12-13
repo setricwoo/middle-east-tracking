@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-13T11:15:51.959453",
+  "fetchedAt": "2026-12-14T01:58:25.290224",
   "events": {
     "trump-announces-end-of-military-operations-against-iran-by": {
       "title": "Trump announces end of military operations against Iran by ...?",
@@ -538,7 +538,7 @@
           "question": "Will WTI Crude Oil (WTI) hit (HIGH) $95 in April?",
           "outcomes": {
             "Yes": {
-              "currentPrice": 0.0,
+              "currentPrice": 100.0,
               "priceHistory": []
             },
             "No": {
@@ -547,7 +547,7 @@
             }
           },
           "volume": "0",
-          "closed": false
+          "closed": true
         },
         {
           "question": "Will WTI Crude Oil (WTI) hit (HIGH) $95 in April?",
